@@ -89,7 +89,7 @@ shinyUI(
                        column(10, offset = 1,
                               shiny::tags$div(style = "background-color: #e8f3fd; width: 100%; border-radius: 5px;",
                                               fluidRow(
-                                                column(2, offset=1, shiny::tags$img(src = "https://www.uni-oldenburg.de/img/orga/f5icbm/kopflogo.png", width = "70px", height = "90px"), shiny::tags$img(src = "UniOld.png", width = "70px", height = "70px",  align = "center")),
+                                                column(2, offset=1, shiny::tags$img(src = "https://www.uni-oldenburg.de/img/orga/f5icbm/kopflogo.png", width = "70px", height = "90px"), shiny::tags$img(src = "https://rhea.icbm.uni-oldenburg.de/shiny/VIRIDIC08/UniOld.png", width = "70px", height = "70px",  align = "center")),
                                                 column(7, 
                                                        h1(" "),
                                                        h5(shiny::tags$b("    Developer - Cristina Moraru, PhD")),
@@ -309,7 +309,7 @@ shinyUI(
                          column(12, offset = 0,
                                 shiny::tags$div(style = "background-color: #e8f3fd; width: 100%; border-radius: 5px;",
                                                 fluidRow(
-                                                    column(2, offset=1, shiny::tags$img(src = "https://www.uni-oldenburg.de/img/orga/f5icbm/kopflogo.png", width = "70px", height = "90px"), shiny::tags$img(src = "UniOld.png", width = "70px", height = "70px",  align = "center")),
+                                                    column(2, offset=1, shiny::tags$img(src = "https://www.uni-oldenburg.de/img/orga/f5icbm/kopflogo.png", width = "70px", height = "90px"), shiny::tags$img(src = "https://rhea.icbm.uni-oldenburg.de/shiny/VIRIDIC08/UniOld.png", width = "70px", height = "70px",  align = "center")),
                                                     column(7, 
                                                            h1(" "),
                                                            h5(shiny::tags$b("    Developer - Cristina Moraru, PhD")),
@@ -363,7 +363,7 @@ shinyUI(
                          column(10, offset = 1,
                                 shiny::tags$div(style = "background-color: #e8f3fd; width: 100%; border-radius: 5px;",
                                                 fluidRow(
-                                                    column(2, offset=1, shiny::tags$img(src = "https://www.uni-oldenburg.de/img/orga/f5icbm/kopflogo.png", width = "70px", height = "90px"), shiny::tags$img(src = "UniOld.png", width = "70px", height = "70px",  align = "center")),
+                                                    column(2, offset=1, shiny::tags$img(src = "https://www.uni-oldenburg.de/img/orga/f5icbm/kopflogo.png", width = "70px", height = "90px"), shiny::tags$img(src = "https://rhea.icbm.uni-oldenburg.de/shiny/VIRIDIC08/UniOld.png", width = "70px", height = "70px",  align = "center")),
                                                     column(7, 
                                                            h1(" "),
                                                            h5(shiny::tags$b("    Developer - Cristina Moraru, PhD")),
