@@ -32,7 +32,13 @@ RUN git clone https://github.com/josefcatala/VIRIDIC.git /srv/shiny-server
 
 # Instalar paquetes de R en orden
 RUN R -e "options(repos = c(CRAN = 'https://cloud.r-project.org/'))" && \
-    R -e "install.packages(c('shiny', 'stringr', 'magrittr', 'dplyr', 'tibble', 'purrr', 'tidyr', 'ggplot2', 'data.table', 'DT', 'shinyjs', 'shinyWidgets', 'shinythemes', 'seqinr', 'reshape2', 'ph>
+    RUN Rscript -e "install.packages(c( \
+    'shiny', 'stringr', 'magrittr', 'dplyr', 'tibble', \
+    'purrr', 'tidyr', 'ggplot2', 'data.table', 'DT', \
+    'shinyjs', 'shinyWidgets', 'shinythemes', 'seqinr', \
+    'reshape2', 'pheatmap', 'fastcluster', 'parallelDist', \
+    'furrr', 'future', 'BiocManager' \
+    ), repos='https://cloud.r-project.org/', Ncpus=8)"
 
 # Bioconductor (incluyendo ComplexHeatmap)
 RUN R -e "if (!require('BiocManager', quietly = TRUE)) install.packages('BiocManager')" && \
