@@ -40,8 +40,9 @@ RUN Rscript -e "install.packages(c( \
     ), repos='https://cloud.r-project.org/', Ncpus=8)"
 
 # Bioconductor (incluyendo ComplexHeatmap)
-RUN R -e "if (!require('BiocManager', quietly = TRUE)) install.packages('BiocManager')" && \
-    R -e "BiocManager::install(c('IRanges', 'ComplexHeatmap', 'Biostrings'), ask=FALSE, Ncpus=8)"
+RUN Rscript -e "BiocManager::install( \
+    c('IRanges', 'ComplexHeatmap', 'Biostrings'), \
+    ask=FALSE, update=FALSE, Ncpus=8)"
 
 EXPOSE 3838
 
