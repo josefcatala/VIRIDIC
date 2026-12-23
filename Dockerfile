@@ -31,8 +31,7 @@ RUN apt-get update && apt-get install -y \
 RUN git clone https://github.com/josefcatala/VIRIDIC.git /srv/shiny-server
 
 # Instalar paquetes de R en orden
-RUN R -e "options(repos = c(CRAN = 'https://cloud.r-project.org/'))" && \
-    RUN Rscript -e "install.packages(c( \
+RUN Rscript -e "install.packages(c( \
     'shiny', 'stringr', 'magrittr', 'dplyr', 'tibble', \
     'purrr', 'tidyr', 'ggplot2', 'data.table', 'DT', \
     'shinyjs', 'shinyWidgets', 'shinythemes', 'seqinr', \
